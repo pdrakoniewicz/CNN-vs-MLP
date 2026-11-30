@@ -15,7 +15,7 @@ Projekt w PyTorchu porównujący klasyczną sieć w pełni połączoną (MLP) z 
 | Metryka | LeNet-5 (CNN) | MLP |
 | --- | --- | --- |
 | Liczba parametrów | 61 706 | 11 972 510 |
-| Najlepsze hiperparametry (Optuna) | SGD, lr ≈ 0.045, batch 256 | Adam, lr ~ 0.008, batch 128 |
+| Najlepsze hiperparametry (Optuna) | SGD, lr ~ 0.045, batch 256 | Adam, lr ~ 0.008, batch 128 |
 | Czas treningu (10 epok) | ~310 s (~5 min) | ~1947 s (~32.5 min) |
 | Dokładność bazowa (test) | 98.62% | 95.70% |
 
